@@ -40,6 +40,7 @@ I'm a developer focused on **Python**, **AI Agents**, **Model Context Protocol (
 ### 🎫 [summitdesk-event-checkin — Event Check-In & Session Tracker](https://github.com/Mobeenahmedmehr/summitdesk-event-checkin)
 > *Real-time event check-in desk, live session capacity tracking, organizer analytics, and post-event follow-up app.*
 
+- **Live Demo:** [summitdesk-event-check-in-session-tracker.ai.studio](https://summitdesk-event-check-in-session-tracker.ai.studio/)
 - Built with **React 19**, **TypeScript**, **Tailwind CSS v4**, **Vite**, and **Firebase (Auth + Cloud Firestore)**
 - Features 2D QR badge scanning, walk-in registration, RBAC, formula-safe CSV exports, and CI verification
 
