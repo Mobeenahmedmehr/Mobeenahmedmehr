@@ -17,7 +17,10 @@ I'm a developer focused on **Python**, **AI Agents**, **Model Context Protocol (
 ## Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -33,6 +36,12 @@ I'm a developer focused on **Python**, **AI Agents**, **Model Context Protocol (
 
 - Filesystem-driven state workflow (`Watchers → Needs_Action → Plans → Pending_Approval → Approved → Execution → Done`)
 - Modular Python architecture with custom MCP servers, security enforcement, auditing, and Docker support
+
+### 🎫 [summitdesk-event-checkin — Event Check-In & Session Tracker](https://github.com/Mobeenahmedmehr/summitdesk-event-checkin)
+> *Real-time event check-in desk, live session capacity tracking, organizer analytics, and post-event follow-up app.*
+
+- Built with **React 19**, **TypeScript**, **Tailwind CSS v4**, **Vite**, and **Firebase (Auth + Cloud Firestore)**
+- Features 2D QR badge scanning, walk-in registration, RBAC, formula-safe CSV exports, and CI verification
 
 ### 🧪 [Mobeen_Ahmed — AI, MCP & Python Labs](https://github.com/Mobeenahmedmehr/Mobeen_Ahmed)
 > *Structured hands-on projects and notebooks exploring generative AI, MCP, and Python.*
